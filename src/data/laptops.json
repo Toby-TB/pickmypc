@@ -993,6 +993,15 @@
         "priceType": "promo",
         "updatedAt": "2026-08-24",
         "note": "恒國電訊水货低价"
+      },
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 7550,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24",
+        "note": "New Idea Digital 水货价"
       }
     ]
   },
@@ -1663,6 +1672,54 @@
         "currency": "HKD",
         "priceType": "daily",
         "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-legion5-15iax10-hk",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "Legion 5 15IAX10(U7-255HX/32G/1T/RTX5060,港行)",
+    "cpu": {
+      "name": "Ultra7 255HX",
+      "tier": 8,
+      "cores": 20
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 15.3,
+      "resolution": "2560x1600",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "32GB 大内存配置"
+    ],
+    "prices": [
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 17998,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24",
+        "note": "科栢電腦定价"
+      },
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 14299,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24",
+        "note": "限时购促销,页面标售罄"
       }
     ]
   }
