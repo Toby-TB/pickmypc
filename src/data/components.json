@@ -1,0 +1,1211 @@
+{
+  "cpus": [
+    {
+      "id": "cpu-i3-12100",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 i3-12100(盒装)",
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "baseWatts": 60,
+      "maxWatts": 89,
+      "igpu": true,
+      "cpuTier": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1049,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-i5-12400f",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 i5-12400F(散片)",
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "baseWatts": 65,
+      "maxWatts": 117,
+      "igpu": false,
+      "cpuTier": 4,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 838,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1049,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-i5-13490f",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 i5-13490F(黑盒)",
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "baseWatts": 65,
+      "maxWatts": 148,
+      "igpu": false,
+      "cpuTier": 6,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1499,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-u5-225f",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 Ultra5 225F",
+      "socket": "LGA1851",
+      "cores": 10,
+      "threads": 10,
+      "baseWatts": 65,
+      "maxWatts": 121,
+      "igpu": false,
+      "cpuTier": 6,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 999,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 1099,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-u5-245kf",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 Ultra5 245KF",
+      "socket": "LGA1851",
+      "cores": 14,
+      "threads": 14,
+      "baseWatts": 125,
+      "maxWatts": 159,
+      "igpu": false,
+      "cpuTier": 7,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1219,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-u7-265k",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "酷睿 Ultra7 265K",
+      "socket": "LGA1851",
+      "cores": 20,
+      "threads": 20,
+      "baseWatts": 125,
+      "maxWatts": 250,
+      "igpu": true,
+      "cpuTier": 8,
+      "prices": [
+        {
+          "channel": "pdd",
+          "region": "CN",
+          "price": 2199,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2299,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 2190,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r5-7500f",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R5 7500F(散片)",
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": false,
+      "cpuTier": 5,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 634,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 849,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r7-7700",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R7 7700(盒装)",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": true,
+      "cpuTier": 6,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1499,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r7-9700x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R7 9700X",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": true,
+      "cpuTier": 7,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1729,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1419,
+          "currency": "CNY",
+          "priceType": "subsidy",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 1630,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "Tray 散装"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r7-9800x3d",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R7 9800X3D",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseWatts": 120,
+      "maxWatts": 162,
+      "igpu": true,
+      "cpuTier": 10,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 3799,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 3419,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 2899,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "Tray 散装现货,牌价 HK$3499"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r5-8500g",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R5 8500G(APU)",
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": true,
+      "cpuTier": 3,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 899,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r5-8600g",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R5 8600G(APU)",
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": true,
+      "cpuTier": 4,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1329,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cpu-r7-8700g",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "锐龙 R7 8700G(APU)",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseWatts": 65,
+      "maxWatts": 88,
+      "igpu": true,
+      "cpuTier": 5,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1919,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "gpus": [
+    {
+      "id": "gpu-rtx4060",
+      "category": "gpu",
+      "brand": "NVIDIA",
+      "model": "RTX 4060 8G(七彩虹等非公)",
+      "gpuTier": 5,
+      "vramGB": 8,
+      "gpuWatts": 115,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 240,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2499,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060",
+      "category": "gpu",
+      "brand": "NVIDIA",
+      "model": "RTX 5060 8G",
+      "gpuTier": 6,
+      "vramGB": 8,
+      "gpuWatts": 145,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 270,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 3000,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "华强北现货口径,波动大"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 3399,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "ZOTAC TWIN EDGE OC White 现货价"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060ti-8g",
+      "category": "gpu",
+      "brand": "NVIDIA",
+      "model": "RTX 5060 Ti 8G",
+      "gpuTier": 7,
+      "vramGB": 8,
+      "gpuWatts": 180,
+      "recommendedPsuW": 600,
+      "gpuLengthMm": 300,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 3500,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5060ti-16g",
+      "category": "gpu",
+      "brand": "NVIDIA",
+      "model": "RTX 5060 Ti 16G",
+      "gpuTier": 7,
+      "vramGB": 16,
+      "gpuWatts": 180,
+      "recommendedPsuW": 600,
+      "gpuLengthMm": 300,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 4500,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 5999,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx5070ti",
+      "category": "gpu",
+      "brand": "NVIDIA",
+      "model": "RTX 5070 Ti 16G",
+      "gpuTier": 8,
+      "vramGB": 16,
+      "gpuWatts": 300,
+      "recommendedPsuW": 750,
+      "gpuLengthMm": 330,
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 8200,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "拿货价口径,波动大"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rx9060xt-8g",
+      "category": "gpu",
+      "brand": "AMD",
+      "model": "RX 9060 XT 8G",
+      "gpuTier": 6,
+      "vramGB": 8,
+      "gpuWatts": 160,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 280,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2499,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-b580",
+      "category": "gpu",
+      "brand": "Intel",
+      "model": "Arc B580 12G(蓝戟)",
+      "gpuTier": 5,
+      "vramGB": 12,
+      "gpuWatts": 190,
+      "recommendedPsuW": 600,
+      "gpuLengthMm": 280,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1999,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "motherboards": [
+    {
+      "id": "mb-h610m-s-dd4",
+      "category": "motherboard",
+      "brand": "微星",
+      "model": "PRO H610M-S DDR4",
+      "chipset": "H610",
+      "socket": "LGA1700",
+      "formFactor": "mATX",
+      "ddrGen": 4,
+      "memSlots": 2,
+      "maxMemGB": 64,
+      "m2Slots": 1,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 449,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b760m-a-dd4-ii",
+      "category": "motherboard",
+      "brand": "微星",
+      "model": "PRO B760M-A DDR4 II",
+      "chipset": "B760",
+      "socket": "LGA1700",
+      "formFactor": "mATX",
+      "ddrGen": 4,
+      "memSlots": 4,
+      "maxMemGB": 128,
+      "m2Slots": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 849,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b760m-tuf-ii",
+      "category": "motherboard",
+      "brand": "华硕",
+      "model": "TUF B760M-PLUS WIFI II 重炮手",
+      "chipset": "B760",
+      "socket": "LGA1700",
+      "formFactor": "mATX",
+      "ddrGen": 5,
+      "memSlots": 4,
+      "maxMemGB": 192,
+      "m2Slots": 3,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1239,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b650m-mortar",
+      "category": "motherboard",
+      "brand": "微星",
+      "model": "MAG B650M MORTAR WIFI 迫击炮",
+      "chipset": "B650",
+      "socket": "AM5",
+      "formFactor": "mATX",
+      "ddrGen": 5,
+      "memSlots": 4,
+      "maxMemGB": 192,
+      "m2Slots": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1099,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 1299,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b850m-maxsun",
+      "category": "motherboard",
+      "brand": "铭瑄",
+      "model": "终结者 B850M PRO DARK WIFI",
+      "chipset": "B850",
+      "socket": "AM5",
+      "formFactor": "mATX",
+      "ddrGen": 5,
+      "memSlots": 4,
+      "maxMemGB": 192,
+      "m2Slots": 3,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 899,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b860m-maxsun",
+      "category": "motherboard",
+      "brand": "铭瑄",
+      "model": "终结者 B860M(USB4)",
+      "chipset": "B860",
+      "socket": "LGA1851",
+      "formFactor": "mATX",
+      "ddrGen": 5,
+      "memSlots": 4,
+      "maxMemGB": 192,
+      "m2Slots": 3,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 899,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "mb-b860m-mortar",
+      "category": "motherboard",
+      "brand": "微星",
+      "model": "MAG B860M MORTAR WIFI 迫击炮",
+      "chipset": "B860",
+      "socket": "LGA1851",
+      "formFactor": "mATX",
+      "ddrGen": 5,
+      "memSlots": 4,
+      "maxMemGB": 256,
+      "m2Slots": 3,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1199,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "rams": [
+    {
+      "id": "ram-ddr4-32g",
+      "category": "ram",
+      "brand": "光威/金百达 等",
+      "model": "DDR4 3200 16G×2 套条",
+      "capacityGB": 32,
+      "ddrGen": 4,
+      "speedMTs": 3200,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 919,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "DDR4 高位补涨期"
+        }
+      ]
+    },
+    {
+      "id": "ram-ddr5-6000-32g",
+      "category": "ram",
+      "brand": "金百达/宏碁掠夺者 等",
+      "model": "DDR5 6000 C30 16G×2 套条",
+      "capacityGB": 32,
+      "ddrGen": 5,
+      "speedMTs": 6000,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2459,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "内存历史高位期"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 3350,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "ADATA XPG Lancer Blade RGB D5-6000C48"
+        }
+      ]
+    },
+    {
+      "id": "ram-ddr5-4800-64g",
+      "category": "ram",
+      "brand": "金邦",
+      "model": "DDR5 4800 32G×2(64G)套条",
+      "capacityGB": 64,
+      "ddrGen": 5,
+      "speedMTs": 4800,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 4398,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ram-ddr5-6000-48g",
+      "category": "ram",
+      "brand": "宏碁掠夺者",
+      "model": "冰刃 DDR5 6000 C28 24G×2 套条",
+      "capacityGB": 48,
+      "ddrGen": 5,
+      "speedMTs": 6000,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 6803,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "ssds": [
+    {
+      "id": "ssd-tiplus7100-1tb",
+      "category": "ssd",
+      "brand": "致态",
+      "model": "TiPlus7100 1TB(PCIe4.0)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1239,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "NAND 涨价高位期"
+        }
+      ]
+    },
+    {
+      "id": "ssd-tiplus7100s-1tb",
+      "category": "ssd",
+      "brand": "致态",
+      "model": "TiPlus7100s 1TB(PCIe4.0)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "pdd",
+          "region": "CN",
+          "price": 1199,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-990evoplus-1tb",
+      "category": "ssd",
+      "brand": "三星",
+      "model": "990 EVO Plus 1TB(PCIe4.0)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1499,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-samsung-990pro-1tb-hk",
+      "category": "ssd",
+      "brand": "三星",
+      "model": "990 PRO 1TB(PCIe4.0 旗舰)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 1750,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-zhitai-ti600-1tb-hk",
+      "category": "ssd",
+      "brand": "致态",
+      "model": "Ti600 1TB(PCIe4.0)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 1310,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "psus": [
+    {
+      "id": "psu-aigo-550-bronze",
+      "category": "psu",
+      "brand": "爱国者",
+      "model": "电竞550W 铜牌直出",
+      "wattage": 550,
+      "psuRating": "铜牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 169,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-antec-ne550-gold",
+      "category": "psu",
+      "brand": "安钛克",
+      "model": "NE550 金牌全模组",
+      "wattage": 550,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "taobao",
+          "region": "CN",
+          "price": 399,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-antec-ne650-gold",
+      "category": "psu",
+      "brand": "安钛克",
+      "model": "NE650 金牌全模组",
+      "wattage": 650,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 339,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-antec-ne750-gold",
+      "category": "psu",
+      "brand": "安钛克",
+      "model": "NE750 金牌全模组",
+      "wattage": 750,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 569,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-leadexg-550-gold",
+      "category": "psu",
+      "brand": "振华",
+      "model": "LEADEX G 550W 金牌全模组",
+      "wattage": 550,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 529,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "coolers": [
+    {
+      "id": "cool-axp90x47",
+      "category": "cooler",
+      "brand": "利民",
+      "model": "AXP90-X47 下压式(47mm)",
+      "coolerType": "风冷",
+      "tdpCapacity": 70,
+      "heightMm": 47,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 169,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-pa120se",
+      "category": "cooler",
+      "brand": "利民",
+      "model": "PA120 SE 双塔风冷(155mm)",
+      "coolerType": "风冷",
+      "tdpCapacity": 245,
+      "heightMm": 155,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 179,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-fe240",
+      "category": "cooler",
+      "brand": "利民",
+      "model": "FE240 一体式240水冷",
+      "coolerType": "240水冷",
+      "tdpCapacity": 250,
+      "radiatorMm": 240,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 259,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-fm360",
+      "category": "cooler",
+      "brand": "利民",
+      "model": "冰封远景 FM360 一体式360水冷",
+      "coolerType": "360水冷",
+      "tdpCapacity": 300,
+      "radiatorMm": 360,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 426,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-sama-m2",
+      "category": "case",
+      "brand": "先马",
+      "model": "平头哥M2 mesh(mATX小箱)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "coolerMaxHeightMm": 165,
+      "gpuMaxLengthMm": 345,
+      "radiatorSupport": [
+        240
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 119,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "case-aigo-yogom2",
+      "category": "case",
+      "brand": "爱国者",
+      "model": "YOGO M2(mATX 玻璃侧透)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "coolerMaxHeightMm": 160,
+      "gpuMaxLengthMm": 350,
+      "radiatorSupport": [
+        240
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 159,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "case-aigo-yogom2pro",
+      "category": "case",
+      "brand": "爱国者",
+      "model": "YOGO M2 PRO(ATX中塔)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "coolerMaxHeightMm": 167,
+      "gpuMaxLengthMm": 360,
+      "radiatorSupport": [
+        240,
+        360
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 249,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "case-lianli-o11devo",
+      "category": "case",
+      "brand": "联力",
+      "model": "包豪斯 O11D EVO RGB(海景房)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "coolerMaxHeightMm": 167,
+      "gpuMaxLengthMm": 426,
+      "radiatorSupport": [
+        240,
+        360
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1199,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ],
+  "fans": [
+    {
+      "id": "fan-c12c-x3",
+      "category": "fan",
+      "brand": "利民",
+      "model": "TL-C12C 三连包(PWM温控)",
+      "packSize": 3,
+      "argb": false,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 59.9,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "fan-c12c-s-argb",
+      "category": "fan",
+      "brand": "利民",
+      "model": "TL-C12C-S ARGB 单颗装",
+      "packSize": 1,
+      "argb": true,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 14.6,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "lenovo-xiaoxin16-2025",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "小新16 2025 锐龙版(R7-8745HS/16G/512G)",
+    "cpu": {
+      "name": "R7-8745HS",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "Radeon 780M 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 16,
+      "resolution": "1920x1200",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "weightKg": 1.86,
+    "highlights": [
+      "大屏轻薄本",
+      "国补后性价比高"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5399,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 4880,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "xiaomi-redmibook16-2024",
+    "type": "laptop",
+    "brand": "小米",
+    "model": "RedmiBook 16 2024(i5-12450H/16G/1T)",
+    "cpu": {
+      "name": "i5-12450H",
+      "tier": 4,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "UHD 核显",
+      "tier": 1,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "1920x1200",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "weightKg": 1.63,
+    "batteryWh": 72,
+    "highlights": [
+      "1TB 大硬盘",
+      "入门价大屏"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 3499,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 2705,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "honor-magicbook-x16-2026",
+    "type": "laptop",
+    "brand": "荣耀",
+    "model": "MagicBook X16 2026(Ultra5 125H/24G/1T)",
+    "cpu": {
+      "name": "Ultra5 125H",
+      "tier": 6,
+      "cores": 14
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 24,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 120,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "2.5K 120Hz 护眼屏",
+      "24GB 大内存"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 4989,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 3964,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-xiaoxinpro14-2026",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "小新Pro14 2026 AI元启(Ultra5 336H/32G/1T)",
+    "cpu": {
+      "name": "Ultra5 336H",
+      "tier": 7,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 14,
+      "resolution": "2880x1800",
+      "refreshHz": 120,
+      "panelType": "OLED"
+    },
+    "weightKg": 1.39,
+    "batteryWh": 80,
+    "highlights": [
+      "2.8K OLED 1100nits",
+      "32GB 内存"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5950,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-xiaoxinpro16-2026",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "小新Pro16 2026 AI元启(Ultra5 336H/32G/1T)",
+    "cpu": {
+      "name": "Ultra5 336H",
+      "tier": 7,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2880x1800",
+      "refreshHz": 120,
+      "panelType": "OLED"
+    },
+    "weightKg": 1.76,
+    "batteryWh": 80,
+    "highlights": [
+      "预留内存/硬盘扩展位"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6120,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "asus-wuliepro16-2025",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "无畏Pro16 2025 酷睿版(Ultra7 255H/32G/1T)",
+    "cpu": {
+      "name": "Ultra7 255H",
+      "tier": 8,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 144,
+      "panelType": "IPS"
+    },
+    "weightKg": 1.79,
+    "batteryWh": 70,
+    "highlights": [
+      "内存可扩展"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 5839,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "honor-magicbookpro16-2025",
+    "type": "laptop",
+    "brand": "荣耀",
+    "model": "MagicBook Pro 16 2025(Ultra5 225H/32G/1T)",
+    "cpu": {
+      "name": "Ultra5 225H",
+      "tier": 6,
+      "cores": 14
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "3072x1920",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "batteryWh": 75,
+    "highlights": [
+      "3K 165Hz 电竞屏"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5121,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "mechrevo-wujie14x-2025",
+    "type": "laptop",
+    "brand": "机械革命",
+    "model": "无界14X 2025 锐龙版(R7-8745HS/32G/1T)",
+    "cpu": {
+      "name": "R7-8745HS",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "Radeon 780M 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 14,
+      "resolution": "2880x1800",
+      "refreshHz": 120,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "4000 元档 32GB+2.8K",
+      "续航约13h"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 4399,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 4099,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-pro16gt-ultra9",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "小新Pro16 GT AI元启(Ultra9 285H/32G/1T)",
+    "cpu": {
+      "name": "Ultra9 285H",
+      "tier": 9,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "Arc 核显(85W释放)",
+      "tier": 4,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2880x1800",
+      "refreshHz": 120,
+      "panelType": "OLED"
+    },
+    "weightKg": 1.71,
+    "batteryWh": 84,
+    "highlights": [
+      "核显性能接近独显入门级",
+      "HDR1000 屏幕"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6400,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "asus-tianxuan-air-2025",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "天选Air 2025(AI7 H350/RTX5060/32G/1T)",
+    "cpu": {
+      "name": "Ryzen AI 7 H350",
+      "tier": 7,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "RTX 5060 (110W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 14,
+      "resolution": "2560x1600",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "weightKg": 1.46,
+    "batteryWh": 73,
+    "highlights": [
+      "1.46kg 高性能全能本",
+      "G-Sync"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 9699,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7099,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "asus-wuliepro16-rtx5060",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "无畏Pro16 2025 RTX5060版(Ultra9 285H/16G/1T)",
+    "cpu": {
+      "name": "Ultra9 285H",
+      "tier": 9,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 144,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "创作+游戏兼顾",
+      "内存可扩至64G"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5899,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "mechrevo-yaoshi16-ultra",
+    "type": "laptop",
+    "brand": "机械革命",
+    "model": "耀世16 Ultra(U9-275HX/RTX5070Ti/32G/1T)",
+    "cpu": {
+      "name": "Ultra9 275HX",
+      "tier": 9,
+      "cores": 24
+    },
+    "gpu": {
+      "name": "RTX 5070 Ti",
+      "tier": 8,
+      "vram": 16,
+      "integrated": false
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "旗舰性能游戏本"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 11499,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-r7000p-2025",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "拯救者R7000P 2025(R9-8940HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "R9-8940HX",
+      "tier": 8,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "weightKg": 2.4,
+    "batteryWh": 80,
+    "highlights": [
+      "2.5K 240Hz 500nit",
+      "一线品牌游戏本标杆"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6735,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-r9000p-5070",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "拯救者R9000P 2025 AI元启(R9-8945HX/RTX5070/32G/1T)",
+    "cpu": {
+      "name": "R9-8945HX",
+      "tier": 8,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5070",
+      "tier": 7,
+      "vram": 12,
+      "integrated": false
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "batteryWh": 80,
+    "highlights": [
+      "RTX5070 12GB",
+      "高负载表现出色"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 11149,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8999,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-y9000p-oled-2025",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "拯救者Y9000P 2025 AI元启(U9-275HX/RTX5060/32G/1T OLED)",
+    "cpu": {
+      "name": "Ultra9 275HX",
+      "tier": 9,
+      "cores": 24
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "OLED"
+    },
+    "batteryWh": 80,
+    "highlights": [
+      "2.5K OLED 240Hz"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 9909,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "hp-omen11-i7-5060",
+    "type": "laptop",
+    "brand": "惠普",
+    "model": "暗影精灵11(i7-14650HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "i7-14650HX",
+      "tier": 7,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "weightKg": 2.3,
+    "batteryWh": 83,
+    "highlights": [
+      "国际大牌里性价比突出"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7899,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6239,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "asus-tianxuan6pro-u7",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "天选6 Pro 酷睿版(U7-255HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "Ultra7 255HX",
+      "tier": 8,
+      "cores": 20
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "weightKg": 2.2,
+    "batteryWh": 90,
+    "highlights": [
+      "90Wh 大电池"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 9699,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7759,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "mechrevo-jiaolong16pro-2026",
+    "type": "laptop",
+    "brand": "机械革命",
+    "model": "蛟龙16 Pro 2026(R9-8945HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "R9-8945HX",
+      "tier": 8,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 180,
+      "panelType": "IPS"
+    },
+    "batteryWh": 80,
+    "highlights": [
+      "同价位堆料激进"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8399,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6799,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "mechrevo-jiguang-x",
+    "type": "laptop",
+    "brand": "机械革命",
+    "model": "极光X(i7-13700HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "i7-13700HX",
+      "tier": 7,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 180,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "5000 元档最便宜的 RTX5060 游戏本之一"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6699,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5359,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "thunderobot-lieren-s",
+    "type": "laptop",
+    "brand": "雷神",
+    "model": "猎刃S 2025(i9-13900HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "i9-13900HX",
+      "tier": 8,
+      "cores": 24
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "防眩光大屏"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7499,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5999,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-mba13-m4",
+    "type": "laptop",
+    "brand": "Apple",
+    "model": "MacBook Air 13\" M4(16G/256G)",
+    "cpu": {
+      "name": "Apple M4 (10核)",
+      "tier": 7,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "M4 GPU (8核)",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 256,
+    "screen": {
+      "size": 13.6,
+      "resolution": "2560x1664",
+      "refreshHz": 60,
+      "panelType": "LCD"
+    },
+    "weightKg": 1.24,
+    "batteryWh": 53.8,
+    "highlights": [
+      "无风扇静音",
+      "macOS 生态",
+      "续航长"
+    ],
+    "prices": [
+      {
+        "channel": "apple-cn",
+        "region": "CN",
+        "price": 7999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6199,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 7999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "elecboy",
+        "region": "HK",
+        "price": 7999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "shoppy",
+        "region": "HK",
+        "price": 7149,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-mba15-m4-24-512",
+    "type": "laptop",
+    "brand": "Apple",
+    "model": "MacBook Air 15\" M4(24G/512G)",
+    "cpu": {
+      "name": "Apple M4 (10核)",
+      "tier": 7,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "M4 GPU (10核)",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 24,
+    "storageGB": 512,
+    "screen": {
+      "size": 15.3,
+      "resolution": "2880x1864",
+      "refreshHz": 60,
+      "panelType": "LCD"
+    },
+    "weightKg": 1.51,
+    "batteryWh": 66.5,
+    "highlights": [
+      "15寸大屏轻薄",
+      "六扬声器"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 10999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "hktvmall",
+        "region": "HK",
+        "price": 9999,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "amazon-us",
+        "region": "US",
+        "price": 1300,
+        "currency": "USD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-mbp14-m4",
+    "type": "laptop",
+    "brand": "Apple",
+    "model": "MacBook Pro 14\" M4(16G/512G)",
+    "cpu": {
+      "name": "Apple M4 (10核)",
+      "tier": 7,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "M4 GPU (10核)",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 14.2,
+      "resolution": "3024x1964",
+      "refreshHz": 120,
+      "panelType": "mini-LED"
+    },
+    "weightKg": 1.55,
+    "batteryWh": 72.4,
+    "highlights": [
+      "XDR 1600nit 专业屏",
+      "主动散热持续性能"
+    ],
+    "prices": [
+      {
+        "channel": "apple-cn",
+        "region": "CN",
+        "price": 12999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 12999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "fortress",
+        "region": "HK",
+        "price": 12650,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-mbp14-m4pro",
+    "type": "laptop",
+    "brand": "Apple",
+    "model": "MacBook Pro 14\" M4 Pro(24G/512G)",
+    "cpu": {
+      "name": "Apple M4 Pro (12核)",
+      "tier": 8,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "M4 Pro GPU (16核)",
+      "tier": 6,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 24,
+    "storageGB": 512,
+    "screen": {
+      "size": 14.2,
+      "resolution": "3024x1964",
+      "refreshHz": 120,
+      "panelType": "mini-LED"
+    },
+    "weightKg": 1.6,
+    "batteryWh": 72.4,
+    "highlights": [
+      "视频剪辑生产力首选笔记本之一"
+    ],
+    "prices": [
+      {
+        "channel": "apple-cn",
+        "region": "CN",
+        "price": 16999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 15999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 14500,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-mba13-m5-hk",
+    "type": "laptop",
+    "brand": "Apple",
+    "model": "MacBook Air 13\" M5(16G/256G,港行新款)",
+    "cpu": {
+      "name": "Apple M5",
+      "tier": 8,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "M5 GPU",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 256,
+    "screen": {
+      "size": 13.6,
+      "resolution": "2560x1664",
+      "refreshHz": 60,
+      "panelType": "LCD"
+    },
+    "highlights": [
+      "2026 新款 M5 芯片"
+    ],
+    "prices": [
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 8999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "fortress",
+        "region": "HK",
+        "price": 8549,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  }
+]

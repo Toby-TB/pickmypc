@@ -1,0 +1,315 @@
+[
+  {
+    "id": "apple-imac24-m4",
+    "type": "aio",
+    "brand": "Apple",
+    "model": "iMac 24\" M4(16G/256G,8核GPU)",
+    "cpu": {
+      "name": "Apple M4 (8核)",
+      "tier": 7,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "M4 GPU (8核)",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 256,
+    "screen": {
+      "size": 24,
+      "resolution": "4480x2520",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "4.5K 一体化设计",
+      "桌面级整洁"
+    ],
+    "prices": [
+      {
+        "channel": "apple-cn",
+        "region": "CN",
+        "price": 10999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8999,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "huawei-matestation-x",
+    "type": "aio",
+    "brand": "华为",
+    "model": "MateStation X 2023(28.2\" 4K触控/i5-12500H/16G/512G)",
+    "cpu": {
+      "name": "i5-12500H",
+      "tier": 6,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "Iris Xe 核显",
+      "tier": 2,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 28.2,
+      "resolution": "3840x2560",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "4K+ 触控大屏",
+      "华为生态协同"
+    ],
+    "prices": [
+      {
+        "channel": "vmall",
+        "region": "CN",
+        "price": 9799,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "dell-inspiron-aio27",
+    "type": "aio",
+    "brand": "戴尔",
+    "model": "灵越 AIO 27\"(13代i7/16G/1T)",
+    "cpu": {
+      "name": "i7-1360P",
+      "tier": 6,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "Iris Xe 核显",
+      "tier": 2,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 27,
+      "resolution": "1920x1080",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "家庭办公一体机",
+      "1TB 存储"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7749,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6578,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-geekpro-2024",
+    "type": "prebuilt",
+    "brand": "联想",
+    "model": "GeekPro 2024(i5-14400F/RTX4060/16G/1T)",
+    "cpu": {
+      "name": "i5-14400F",
+      "tier": 5,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "RTX 4060",
+      "tier": 5,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "highlights": [
+      "大牌整机省心",
+      "适合入门游戏/家用"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6099,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "hp-omen25l-4060ti",
+    "type": "prebuilt",
+    "brand": "惠普",
+    "model": "暗影精灵10 25L(i5-14400F/RTX4060Ti/16G/1T)",
+    "cpu": {
+      "name": "i5-14400F",
+      "tier": 5,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "RTX 4060 Ti",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "highlights": [
+      "品牌整机+独显",
+      "国补后约5412元"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6799,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5412,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "gmk-k8-plus-32g",
+    "type": "minipc",
+    "brand": "极摩客",
+    "model": "K8 Plus(R7-8845HS/32G/1T)迷你主机",
+    "cpu": {
+      "name": "R7-8845HS",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "Radeon 780M 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "highlights": [
+      "巴掌大小",
+      "可外接双4K屏"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 3299,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "beelink-ser9-hx370",
+    "type": "minipc",
+    "brand": "零刻",
+    "model": "SER9(AI9 HX370/32G/1T)迷你主机",
+    "cpu": {
+      "name": "AI9 HX370",
+      "tier": 8,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "Radeon 890M 核显",
+      "tier": 4,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "highlights": [
+      "2026 迷你主机性能标杆",
+      "AI 算力强"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 5559,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pdd",
+        "region": "CN",
+        "price": 5259,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "mechrevo-imini-s700",
+    "type": "minipc",
+    "brand": "机械革命",
+    "model": "imini S700(R7-8845HS/16G/1T)迷你主机",
+    "cpu": {
+      "name": "R7-8845HS",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "Radeon 780M 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "highlights": [
+      "国补后高性价比办公机"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 2398,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  }
+]
