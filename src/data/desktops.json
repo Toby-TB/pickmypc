@@ -43,6 +43,14 @@
         "currency": "CNY",
         "priceType": "subsidy",
         "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 9999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
       }
     ]
   },
@@ -308,6 +316,67 @@
         "price": 2398,
         "currency": "CNY",
         "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-macmini-m4",
+    "type": "minipc",
+    "brand": "Apple",
+    "model": "Mac mini M4(16G/256G)",
+    "cpu": {
+      "name": "Apple M4 (10核)",
+      "tier": 7,
+      "cores": 10
+    },
+    "gpu": {
+      "name": "M4 GPU (10核)",
+      "tier": 5,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 16,
+    "storageGB": 256,
+    "highlights": [
+      "巴掌大的桌面性能怪兽"
+    ],
+    "prices": [
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 4599,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "apple-macmini-m4pro",
+    "type": "minipc",
+    "brand": "Apple",
+    "model": "Mac mini M4 Pro(12核CPU/16核GPU/24G/512G)",
+    "cpu": {
+      "name": "M4 Pro (12核)",
+      "tier": 8,
+      "cores": 12
+    },
+    "gpu": {
+      "name": "M4 Pro GPU (16核)",
+      "tier": 6,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 24,
+    "storageGB": 512,
+    "prices": [
+      {
+        "channel": "apple-hk",
+        "region": "HK",
+        "price": 10599,
+        "currency": "HKD",
+        "priceType": "daily",
         "updatedAt": "2026-08-24"
       }
     ]

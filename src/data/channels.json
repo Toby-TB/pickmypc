@@ -1,22 +1,136 @@
 {
   "channels": [
-    { "id": "jd", "name": "京东自营", "region": "CN", "note": "自营发货快,常叠加国家补贴" },
-    { "id": "tmall", "name": "天猫旗舰店", "region": "CN", "note": "大促满减偶有低价" },
-    { "id": "pdd", "name": "拼多多百亿补贴", "region": "CN", "note": "通常比京东低3%-8%,注意店铺资质" },
-    { "id": "taobao", "name": "淘宝(散片/板U套装)", "region": "CN", "note": "DIY 散片渠道,保修依赖店保" },
-    { "id": "vmall", "name": "华为商城", "region": "CN", "note": "华为官方商城" },
-    { "id": "apple-cn", "name": "Apple 中国官网", "region": "CN", "note": "官方定价,教育优惠另计" },
-    { "id": "apple-hk", "name": "Apple 香港官网", "region": "HK", "note": "港行官方定价" },
-    { "id": "fortress", "name": "丰泽 Fortress", "region": "HK", "note": "香港大型电器连锁,网店明码标价" },
-    { "id": "broadway", "name": "百老汇 Broadway", "region": "HK", "note": "连锁电器行,会员积分体系" },
-    { "id": "wilson", "name": "卫讯 Wilson", "region": "HK", "note": "促销导向,部分特价限门市自取" },
-    { "id": "hktvmall", "name": "HKTVmall", "region": "HK", "note": "多商户平台,券后常有全网低价" },
-    { "id": "shoppy", "name": "Shoppy 寬樂買(HKBN)", "region": "HK", "note": "香港宽频旗下商城" },
-    { "id": "csl", "name": "csl.", "region": "HK", "note": "电讯商零售" },
-    { "id": "pricehk", "name": "price.com.hk 商户报价", "region": "HK", "note": "比价网聚合行情(行货/水货混合)" },
-    { "id": "elecboy", "name": "电器帮 ElecBoy", "region": "HK", "note": "香港行货数码电商,尖沙咀旗舰店,Apple 定价常年稳定" },
-    { "id": "centralfield", "name": "中田電腦 CentralField", "region": "HK", "note": "1983 年创立,深水埗高登 DIY 硬件龙头,网店全线明码标价" },
-    { "id": "golden", "name": "深水埗黄金/高登商场", "region": "HK", "note": "线下脑场,可议价,水货传统" },
-    { "id": "amazon-us", "name": "Amazon US 直邮", "region": "US", "note": "仅部分 SKU 支持直邮,预缴税费多退少不补,适合小件" }
+    {
+      "id": "jd",
+      "name": "京东自营",
+      "region": "CN",
+      "note": "自营发货快,常叠加国家补贴"
+    },
+    {
+      "id": "tmall",
+      "name": "天猫旗舰店",
+      "region": "CN",
+      "note": "大促满减偶有低价"
+    },
+    {
+      "id": "pdd",
+      "name": "拼多多百亿补贴",
+      "region": "CN",
+      "note": "通常比京东低3%-8%,注意店铺资质"
+    },
+    {
+      "id": "taobao",
+      "name": "淘宝(散片/板U套装)",
+      "region": "CN",
+      "note": "DIY 散片渠道,保修依赖店保"
+    },
+    {
+      "id": "vmall",
+      "name": "华为商城",
+      "region": "CN",
+      "note": "华为官方商城"
+    },
+    {
+      "id": "apple-cn",
+      "name": "Apple 中国官网",
+      "region": "CN",
+      "note": "官方定价,教育优惠另计"
+    },
+    {
+      "id": "apple-hk",
+      "name": "Apple 香港官网",
+      "region": "HK",
+      "note": "港行官方定价"
+    },
+    {
+      "id": "fortress",
+      "name": "丰泽 Fortress",
+      "region": "HK",
+      "note": "香港大型电器连锁,网店明码标价"
+    },
+    {
+      "id": "broadway",
+      "name": "百老汇 Broadway",
+      "region": "HK",
+      "note": "连锁电器行,会员积分体系"
+    },
+    {
+      "id": "wilson",
+      "name": "卫讯 Wilson",
+      "region": "HK",
+      "note": "促销导向,部分特价限门市自取"
+    },
+    {
+      "id": "hktvmall",
+      "name": "HKTVmall",
+      "region": "HK",
+      "note": "多商户平台,券后常有全网低价"
+    },
+    {
+      "id": "shoppy",
+      "name": "Shoppy 寬樂買(HKBN)",
+      "region": "HK",
+      "note": "香港宽频旗下商城"
+    },
+    {
+      "id": "csl",
+      "name": "csl.",
+      "region": "HK",
+      "note": "电讯商零售"
+    },
+    {
+      "id": "pricehk",
+      "name": "price.com.hk 商户报价",
+      "region": "HK",
+      "note": "比价网聚合行情(行货/水货混合)"
+    },
+    {
+      "id": "elecboy",
+      "name": "电器帮 ElecBoy",
+      "region": "HK",
+      "note": "香港行货数码电商,尖沙咀旗舰店,Apple 定价常年稳定"
+    },
+    {
+      "id": "centralfield",
+      "name": "中田電腦 CentralField",
+      "region": "HK",
+      "note": "1983 年创立,深水埗高登 DIY 硬件龙头,网店全线明码标价"
+    },
+    {
+      "id": "golden",
+      "name": "深水埗黄金/高登商场",
+      "region": "HK",
+      "note": "线下脑场,可议价,水货传统"
+    },
+    {
+      "id": "amazon-us",
+      "name": "Amazon US 直邮",
+      "region": "US",
+      "note": "仅部分 SKU 支持直邮,预缴税费多退少不补,适合小件"
+    },
+    {
+      "id": "cap",
+      "name": "正都電腦 CAP",
+      "region": "HK",
+      "note": "香港20年老店,自置物业,网店满HK$800免运"
+    },
+    {
+      "id": "pricetech",
+      "name": "實惠科技 Price Technology",
+      "region": "HK",
+      "note": "天水围实体店网店,主营DIY硬件"
+    },
+    {
+      "id": "cyberpro",
+      "name": "科栢電腦 Cyber-Pro",
+      "region": "HK",
+      "note": "price.com.hk 商户,游戏本/整机"
+    },
+    {
+      "id": "wisecomputer",
+      "name": "明智電腦 Wise Computer",
+      "region": "HK",
+      "note": "price.com.hk 商户,华硕代理,2年港行保"
+    }
   ]
 }

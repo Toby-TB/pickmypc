@@ -445,6 +445,15 @@
           "currency": "CNY",
           "priceType": "daily",
           "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "pricehk",
+          "region": "HK",
+          "price": 4899,
+          "currency": "HKD",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24",
+          "note": "ASUS TUF 8GB OC 商户促销"
         }
       ]
     },
@@ -474,6 +483,15 @@
           "currency": "CNY",
           "priceType": "daily",
           "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "pricehk",
+          "region": "HK",
+          "price": 3490,
+          "currency": "HKD",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24",
+          "note": "Colorful NB DUO 商户促销"
         }
       ]
     },
@@ -535,6 +553,148 @@
           "channel": "jd",
           "region": "CN",
           "price": 1999,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-colorful-igame5060",
+      "category": "gpu",
+      "brand": "七彩虹",
+      "model": "iGame RTX 5060 Ultra DUO OC 8G",
+      "gpuTier": 6,
+      "vramGB": 8,
+      "gpuWatts": 165,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 270,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2849,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2699,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-colorful-battleax-5060",
+      "category": "gpu",
+      "brand": "七彩虹",
+      "model": "战斧 RTX 5060 DUO 8G(MSRP)",
+      "gpuTier": 6,
+      "vramGB": 8,
+      "gpuWatts": 145,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 260,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2499,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-msi-5060-trio",
+      "category": "gpu",
+      "brand": "微星",
+      "model": "RTX 5060 GAMING TRIO OC 魔龙",
+      "gpuTier": 6,
+      "vramGB": 8,
+      "gpuWatts": 150,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 300,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2899,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-galaxy-5070-metaltop",
+      "category": "gpu",
+      "brand": "影驰",
+      "model": "RTX 5070 金属大师黑金版 OC 12G",
+      "gpuTier": 7,
+      "vramGB": 12,
+      "gpuWatts": 250,
+      "recommendedPsuW": 650,
+      "gpuLengthMm": 320,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 5199,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-sapphire-rx9060xt16",
+      "category": "gpu",
+      "brand": "蓝宝石",
+      "model": "RX 9060 XT 16G 脉动 OC",
+      "gpuTier": 6,
+      "vramGB": 16,
+      "gpuWatts": 160,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 280,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2999,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2849,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "gpu-vastarmor-rx9060xt16",
+      "category": "gpu",
+      "brand": "瀚铠",
+      "model": "RX 9060 XT 16G 合金 V2 OC",
+      "gpuTier": 6,
+      "vramGB": 16,
+      "gpuWatts": 160,
+      "recommendedPsuW": 550,
+      "gpuLengthMm": 186,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2988,
           "currency": "CNY",
           "priceType": "daily",
           "updatedAt": "2026-08-24"
@@ -762,6 +922,15 @@
           "priceType": "daily",
           "updatedAt": "2026-08-24",
           "note": "ADATA XPG Lancer Blade RGB D5-6000C48"
+        },
+        {
+          "channel": "pricehk",
+          "region": "HK",
+          "price": 2980,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "Team T-Force Vulcan 行货最低价"
         }
       ]
     },
@@ -802,6 +971,76 @@
           "currency": "CNY",
           "priceType": "daily",
           "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ram-kb-lastage-d56000-32g",
+      "category": "ram",
+      "brand": "金百达",
+      "model": "银爵 DDR5-6000 C36 16G×2 套条",
+      "capacityGB": 32,
+      "ddrGen": 5,
+      "speedMTs": 6000,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 3100,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24",
+          "note": "暴涨期波动极大,以页面为准"
+        }
+      ]
+    },
+    {
+      "id": "ram-corsair-vengeance-d56000-32g",
+      "category": "ram",
+      "brand": "海盗船",
+      "model": "复仇者 DDR5-6000 32G(2×16)套条",
+      "capacityGB": 32,
+      "ddrGen": 5,
+      "speedMTs": 6000,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 3699,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ram-xpg-lancerblade-d55600-32g",
+      "category": "ram",
+      "brand": "威刚",
+      "model": "XPG Lancer Blade DDR5-5600 32G(2×16)",
+      "capacityGB": 32,
+      "ddrGen": 5,
+      "speedMTs": 5600,
+      "modules": 2,
+      "prices": [
+        {
+          "channel": "pricetech",
+          "region": "HK",
+          "price": 3300,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        },
+        {
+          "channel": "centralfield",
+          "region": "HK",
+          "price": 2980,
+          "currency": "HKD",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24",
+          "note": "装机搭配价"
         }
       ]
     }
@@ -887,6 +1126,57 @@
           "channel": "centralfield",
           "region": "HK",
           "price": 1310,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-crucial-t500-1tb",
+      "category": "ssd",
+      "brand": "英睿达",
+      "model": "T500 Pro 1TB(PCIe4.0/独立缓存)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 1495,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-wd-sn850x-2tb",
+      "category": "ssd",
+      "brand": "西部数据",
+      "model": "SN850X 2TB(PCIe4.0 游戏盘)",
+      "capacityGB": 2048,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 2419,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "ssd-samsung-9100pro-1tb-gen5",
+      "category": "ssd",
+      "brand": "三星",
+      "model": "9100 PRO 1TB(PCIe5.0)",
+      "capacityGB": 1024,
+      "prices": [
+        {
+          "channel": "cap",
+          "region": "HK",
+          "price": 2299,
           "currency": "HKD",
           "priceType": "daily",
           "updatedAt": "2026-08-24"
@@ -984,6 +1274,78 @@
           "updatedAt": "2026-08-24"
         }
       ]
+    },
+    {
+      "id": "psu-seasonic-focus-750",
+      "category": "psu",
+      "brand": "海韵",
+      "model": "FOCUS GX-750 ATX3.0 金牌全模组",
+      "wattage": 750,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 919,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-greatwall-g7-750",
+      "category": "psu",
+      "brand": "长城",
+      "model": "G7 750W 金牌全模组",
+      "wattage": 750,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 499,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-segotep-gm750w",
+      "category": "psu",
+      "brand": "鑫谷",
+      "model": "昆仑 GM750W ATX3.1 金牌全模组",
+      "wattage": 750,
+      "psuRating": "金牌",
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 499,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "psu-antec-cskpro-850",
+      "category": "psu",
+      "brand": "安钛克",
+      "model": "CSK PRO ATX3.1 850W",
+      "wattage": 850,
+      "psuRating": "铜牌",
+      "prices": [
+        {
+          "channel": "pricetech",
+          "region": "HK",
+          "price": 750,
+          "currency": "HKD",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
     }
   ],
   "coolers": [
@@ -1059,6 +1421,63 @@
           "price": 426,
           "currency": "CNY",
           "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-ag400",
+      "category": "cooler",
+      "brand": "九州风神",
+      "model": "玄冰400 AG400G2 单塔风冷",
+      "coolerType": "风冷",
+      "tdpCapacity": 220,
+      "heightMm": 150,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 79,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-xuanbing600",
+      "category": "cooler",
+      "brand": "九州风神",
+      "model": "玄冰600 性能版 单塔6热管",
+      "coolerType": "风冷",
+      "tdpCapacity": 260,
+      "heightMm": 158,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 109,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "cool-cm-212v3",
+      "category": "cooler",
+      "brand": "酷冷至尊",
+      "model": "Hyper 212 Spectrum V3 ARGB",
+      "coolerType": "风冷",
+      "tdpCapacity": 150,
+      "heightMm": 159,
+      "prices": [
+        {
+          "channel": "pricetech",
+          "region": "HK",
+          "price": 180,
+          "currency": "HKD",
+          "priceType": "daily",
           "updatedAt": "2026-08-24"
         }
       ]
@@ -1168,6 +1587,60 @@
           "updatedAt": "2026-08-24"
         }
       ]
+    },
+    {
+      "id": "case-jonsbo-d31",
+      "category": "case",
+      "brand": "乔思伯",
+      "model": "D31 标准版(mATX 双仓)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX"
+      ],
+      "coolerMaxHeightMm": 168,
+      "gpuMaxLengthMm": 400,
+      "radiatorSupport": [
+        240,
+        360
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 219,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24",
+          "note": "历史低价187"
+        }
+      ]
+    },
+    {
+      "id": "case-asus-gt502",
+      "category": "case",
+      "brand": "华硕",
+      "model": "TUF GT502 弹药库(ATX 海景房)",
+      "supportedFormFactors": [
+        "ITX",
+        "mATX",
+        "ATX"
+      ],
+      "coolerMaxHeightMm": 163,
+      "gpuMaxLengthMm": 400,
+      "radiatorSupport": [
+        240,
+        360
+      ],
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 809,
+          "currency": "CNY",
+          "priceType": "promo",
+          "updatedAt": "2026-08-24"
+        }
+      ]
     }
   ],
   "fans": [
@@ -1201,6 +1674,42 @@
           "channel": "jd",
           "region": "CN",
           "price": 14.6,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "fan-jonsbo-za360",
+      "category": "fan",
+      "brand": "乔思伯",
+      "model": "ZA-360BR ARGB 反叶三连包",
+      "packSize": 3,
+      "argb": true,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 189,
+          "currency": "CNY",
+          "priceType": "daily",
+          "updatedAt": "2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "fan-lianli-in120x3",
+      "category": "fan",
+      "brand": "联力",
+      "model": "积木二代 SL IN120 三连包",
+      "packSize": 3,
+      "argb": true,
+      "prices": [
+        {
+          "channel": "jd",
+          "region": "CN",
+          "price": 589,
           "currency": "CNY",
           "priceType": "daily",
           "updatedAt": "2026-08-24"

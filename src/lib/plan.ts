@@ -2,18 +2,23 @@ import type { BestPrice, BuildSpec, Catalog, Component, Plan, PlanItem, Product 
 import { convert } from './currency'
 import { bestPrice } from './pricing'
 import channelData from '../data/channels.json'
+import { getLang, toHant } from '../i18n'
 
 const CH_MAP: Record<string, string> = Object.fromEntries(
   (channelData.channels as { id: string; name: string }[]).map((c) => [c.id, c.name]),
 )
 
+function tr(s: string): string {
+  return getLang() === 'zh-Hant' ? toHant(s) : s
+}
+
 export function channelName(id: string): string {
-  return CH_MAP[id] ?? id
+  return tr(CH_MAP[id] ?? id)
 }
 
 export function typeLabel(t: string): string {
   const map: Record<string, string> = { laptop: '笔记本', aio: '一体机', prebuilt: '台式整机', minipc: '迷你主机' }
-  return map[t] ?? t
+  return tr(map[t] ?? t)
 }
 
 export function findInCatalog(catalog: Catalog, id: string | null): Component | undefined {
@@ -32,23 +37,23 @@ export function componentLabel(c: Component): string {
 export function detailOf(c: Component): string {
   switch (c.category) {
     case 'cpu':
-      return `${c.cores}核${c.threads ?? c.cores}线程 / ${c.socket} / 峰值${c.maxWatts}W`
+      return tr(`${c.cores}核${c.threads ?? c.cores}线程 / ${c.socket} / 峰值${c.maxWatts}W`)
     case 'gpu':
-      return `${c.vramGB}GB 显存 / ${c.gpuWatts}W`
+      return tr(`${c.vramGB}GB 显存 / ${c.gpuWatts}W`)
     case 'motherboard':
-      return `${c.chipset} / ${c.formFactor} / DDR${c.ddrGen}`
+      return `${tr(c.chipset ?? '')} / ${c.formFactor} / DDR${c.ddrGen}`
     case 'ram':
       return `DDR${c.ddrGen}-${c.speedMTs} ×${c.modules}`
     case 'ssd':
       return `${((c.capacityGB ?? 0) / 1024).toFixed(1).replace(/\.0$/, '')}TB NVMe PCIe4.0`
     case 'psu':
-      return `${c.wattage}W / ${c.psuRating}全模组`
+      return `${c.wattage}W${c.psuRating ? ` / ${tr(c.psuRating)}全模组` : ''}`
     case 'cooler':
-      return c.radiatorMm ? `${c.coolerType}(解热${c.tdpCapacity}W)` : `风冷 解热${c.tdpCapacity}W`
+      return c.radiatorMm ? tr(`${c.coolerType ?? ''}(解热${c.tdpCapacity}W)`) : tr(`风冷 解热${c.tdpCapacity}W`)
     case 'case':
-      return `${c.supportedFormFactors?.join('/')} / 显卡限长${c.gpuMaxLengthMm}mm`
+      return `${(c.supportedFormFactors ?? []).join('/')} / ${tr('显卡限长')}${c.gpuMaxLengthMm}mm`
     case 'fan':
-      return `${c.packSize}颗装${c.argb ? ' ARGB' : ''}`
+      return tr(`${c.packSize}颗装`) + (c.argb ? ' ARGB' : '')
     default:
       return ''
   }
@@ -113,18 +118,18 @@ export function makePlan(title: string, items: PlanItem[], profileSummary: strin
 
 export function planToText(plan: Plan): string {
   const lines: string[] = []
-  lines.push(`【选机宝 · 购买方案】${plan.title}`)
-  lines.push(`需求:${plan.profileSummary}`)
-  lines.push(`时间:${plan.createdAt.slice(0, 10)}`)
+  lines.push(tr(`【选机宝 · 购买方案】${plan.title}`))
+  lines.push(`${tr('需求')}:${plan.profileSummary}`)
+  lines.push(`${tr('时间')}:${plan.createdAt.slice(0, 10)}`)
   lines.push('')
   for (const i of plan.items) {
     lines.push(
-      `· [${i.category}] ${i.name} — ${Math.round(convert(i.priceNative, i.currency, 'CNY'))} 元(渠道:${channelName(i.channel)}${i.updatedAt ? `,快照 ${i.updatedAt}` : ''})`,
+      `· [${tr(i.category)}] ${i.name} — ${Math.round(convert(i.priceNative, i.currency, 'CNY'))} ${tr('元')}(${tr('渠道')}:${channelName(i.channel)}${i.updatedAt ? `,${tr('快照')} ${i.updatedAt}` : ''})`,
     )
   }
   const t = planTotals(plan.items)
   lines.push('')
-  lines.push(`合计:约 ¥${Math.round(t.cny)} / HK$${Math.round(t.hkd)}`)
-  lines.push('注:价格为调研快照参考价,下单前请以渠道页面实时价为准。')
+  lines.push(`${tr('合计')}:${tr('约')} ¥${Math.round(t.cny)} / HK$${Math.round(t.hkd)}`)
+  lines.push(tr('注:价格为调研快照参考价,下单前请以渠道页面实时价为准。'))
   return lines.join('\n')
 }

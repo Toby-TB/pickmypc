@@ -975,6 +975,24 @@
         "currency": "HKD",
         "priceType": "promo",
         "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 7580,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24",
+        "note": "寶訊數碼行货价"
+      },
+      {
+        "channel": "pricehk",
+        "region": "HK",
+        "price": 7200,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24",
+        "note": "恒國電訊水货低价"
       }
     ]
   },
@@ -1190,6 +1208,460 @@
         "price": 8549,
         "currency": "HKD",
         "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "msi-titan18-2026",
+    "type": "laptop",
+    "brand": "微星",
+    "model": "泰坦18 2026(U9-275HX/RTX5070Ti/16G/1T)",
+    "cpu": {
+      "name": "Ultra9 275HX",
+      "tier": 9,
+      "cores": 24
+    },
+    "gpu": {
+      "name": "RTX 5070 Ti (140W)",
+      "tier": 8,
+      "vram": 12,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 18,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "weightKg": 3.6,
+    "highlights": [
+      "18寸釉月屏旗舰"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 18999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 17499,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "acer-predator-neo-2026",
+    "type": "laptop",
+    "brand": "宏碁",
+    "model": "掠夺者·战斧10 Neo(U7-255HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "Ultra7 255HX",
+      "tier": 8,
+      "cores": 20
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 14499,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 12776,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "hasee-t8-13650hx",
+    "type": "laptop",
+    "brand": "神舟",
+    "model": "战神T8(i7-13650HX/RTX5060/16G/512G)",
+    "cpu": {
+      "name": "i7-13650HX",
+      "tier": 7,
+      "cores": 14
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 16,
+      "resolution": "1920x1200",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "weightKg": 2.45,
+    "highlights": [
+      "神舟性价比传统艺能"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7199,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "colorful-p16pro-13650hx",
+    "type": "laptop",
+    "brand": "七彩虹",
+    "model": "隐星P16 Pro(i7-13650HX/RTX5060/16G/512G)",
+    "cpu": {
+      "name": "i7-13650HX",
+      "tier": 7,
+      "cores": 14
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 180,
+      "panelType": "IPS"
+    },
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8099,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6884,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "colorful-p16pro-13900hx",
+    "type": "laptop",
+    "brand": "七彩虹",
+    "model": "隐星P16 Pro(i9-13900HX/RTX5060/16G/512G 白色)",
+    "cpu": {
+      "name": "i9-13900HX",
+      "tier": 8,
+      "cores": 24
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 180,
+      "panelType": "IPS"
+    },
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8689,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "alienware-15-2026",
+    "type": "laptop",
+    "brand": "戴尔",
+    "model": "外星人 Alienware 15 2026(R7 260/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "锐龙7 260",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 15.3,
+      "resolution": "1920x1200",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "外星人品牌入门款"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 8499,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "thinkpad-e14-2024",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "ThinkPad E14 AI 2024(Ultra5 125H/32G/1T)",
+    "cpu": {
+      "name": "Ultra5 125H",
+      "tier": 6,
+      "cores": 14
+    },
+    "gpu": {
+      "name": "Arc 核显",
+      "tier": 3,
+      "vram": 0,
+      "integrated": true
+    },
+    "ramGB": 32,
+    "storageGB": 1024,
+    "screen": {
+      "size": 14,
+      "resolution": "2240x1400",
+      "refreshHz": 60,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "商务办公定位",
+      "键盘手感优秀"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 7489,
+        "currency": "CNY",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 6334,
+        "currency": "CNY",
+        "priceType": "subsidy",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "rog-moba-xinrui-2026",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "ROG 魔霸新锐 锐龙版(R9-8940HX/RTX5060/16G/1T)",
+    "cpu": {
+      "name": "R9-8940HX",
+      "tier": 8,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060 (115W)",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 300,
+      "panelType": "IPS"
+    },
+    "batteryWh": 90,
+    "highlights": [
+      "300Hz 星云屏",
+      "ROG 信仰入门"
+    ],
+    "prices": [
+      {
+        "channel": "jd",
+        "region": "CN",
+        "price": 14999,
+        "currency": "CNY",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "lenovo-legion5-15ahp11-hk",
+    "type": "laptop",
+    "brand": "联想",
+    "model": "Legion 5 15AHP11(RTX5060/16G/512G,港行)",
+    "cpu": {
+      "name": "Ryzen 7 250",
+      "tier": 6,
+      "cores": 8
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 512,
+    "screen": {
+      "size": 15.3,
+      "resolution": "2560x1600",
+      "refreshHz": 165,
+      "panelType": "IPS"
+    },
+    "highlights": [
+      "拯救者港行 Legion 系列"
+    ],
+    "prices": [
+      {
+        "channel": "cyberpro",
+        "region": "HK",
+        "price": 15999,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "cyberpro",
+        "region": "HK",
+        "price": 13499,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "asus-tuf-f16-fx608-hk",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "TUF Gaming F16(RTX5060,港行)",
+    "cpu": {
+      "name": "Intel HX 级(港行SKU)",
+      "tier": 7,
+      "cores": 16
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "highlights": [
+      "具体配置以商户页为准",
+      "2年港行保"
+    ],
+    "prices": [
+      {
+        "channel": "wisecomputer",
+        "region": "HK",
+        "price": 16998,
+        "currency": "HKD",
+        "priceType": "daily",
+        "updatedAt": "2026-08-24"
+      },
+      {
+        "channel": "wisecomputer",
+        "region": "HK",
+        "price": 12998,
+        "currency": "HKD",
+        "priceType": "promo",
+        "updatedAt": "2026-08-24"
+      }
+    ]
+  },
+  {
+    "id": "rog-strix-g16-g615lm-hk",
+    "type": "laptop",
+    "brand": "华硕",
+    "model": "ROG Strix G16(U7-255HX/RTX5060/16G/1T,港行)",
+    "cpu": {
+      "name": "Ultra7 255HX",
+      "tier": 8,
+      "cores": 20
+    },
+    "gpu": {
+      "name": "RTX 5060",
+      "tier": 6,
+      "vram": 8,
+      "integrated": false
+    },
+    "ramGB": 16,
+    "storageGB": 1024,
+    "screen": {
+      "size": 16,
+      "resolution": "2560x1600",
+      "refreshHz": 240,
+      "panelType": "IPS"
+    },
+    "prices": [
+      {
+        "channel": "fortress",
+        "region": "HK",
+        "price": 18998,
+        "currency": "HKD",
+        "priceType": "daily",
         "updatedAt": "2026-08-24"
       }
     ]
