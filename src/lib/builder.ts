@@ -48,16 +48,15 @@ export function buildFromProfile(
   const needsDiscreteGpu = usages.some((u) => GPU_SHARES[u] !== undefined)
 
   let build = initialPick(catalog, budget, needsDiscreteGpu, usages)
-  for (let i = 0; i < 8; i++) {
-    const errors = checkBuild(build, catalog).filter((x) => x.level === 'error')
-    if (errors.length === 0) break
-    build = autoFix(build, catalog, budget, needsDiscreteGpu, notes)
-  }
+  build = stabilize(build, catalog, budget, needsDiscreteGpu, notes)
 
   let total = buildTotal(build, catalog)
-  while (total > budget * 1.1) {
+  let guard = 0
+  while (total > budget * 1.1 && guard++ < 12) {
     const before = total
-    build = downgradeOnce(build, catalog, needsDiscreteGpu)
+    const downgraded = downgradeOnce(build, catalog, needsDiscreteGpu)
+    if (downgraded === build) break
+    build = stabilize(downgraded, catalog, budget, needsDiscreteGpu, notes)
     total = buildTotal(build, catalog)
     if (total >= before) break
   }
@@ -66,7 +65,24 @@ export function buildFromProfile(
     notes.push(`按当前市场行情(内存/显卡高价期),该预算下配置约 ¥${Math.round(total)},建议预算上调至 ¥${Math.ceil(total / 500) * 500} 或选择成品机。`)
   }
 
-  return { build, estimatedTotalCny: Math.round(total), overBudget, notes }
+  return { build, estimatedTotalCny: Math.round(total), overBudget, notes: [...new Set(notes)] }
+}
+
+function stabilize(
+  build: BuildSpec,
+  catalog: Catalog,
+  budget: number,
+  needsDiscreteGpu: boolean,
+  notes: string[],
+): BuildSpec {
+  for (let i = 0; i < 10; i++) {
+    const errors = checkBuild(build, catalog).filter((x) => x.level === 'error')
+    if (errors.length === 0) return build
+    const next = autoFix(build, catalog, budget, needsDiscreteGpu, notes)
+    if (next === build) return build
+    build = next
+  }
+  return build
 }
 
 function initialPick(
@@ -211,12 +227,29 @@ function downgradeOnce(build: BuildSpec, catalog: Catalog, hasGpu: boolean): Bui
   const cheaperCpu = catalog.cpus
     .filter((x) => x.id !== build.cpuId && (lowestCny(x.prices) ?? 0) < (lowestCny(catalog.cpus.find((c) => c.id === build.cpuId)?.prices ?? []) ?? 0))
     .sort((a, b) => (lowestCny(b.prices) ?? 0) - (lowestCny(a.prices) ?? 0))
+  const currentMb = catalog.motherboards.find((m) => m.id === build.motherboardId)
+  let fallback: BuildSpec | null = null
   for (const cand of cheaperCpu) {
     if (cand.igpu === false && !build.gpuId) continue
-    const mbOk = catalog.motherboards.some((m) => m.id !== build.motherboardId ? m.socket === cand.socket && (m.ddrGen === catalog.rams.find((r) => r.id === build.ramId)?.ddrGen) : m.socket === cand.socket)
-    if (!mbOk) continue
-    return { ...build, cpuId: cand.id }
+    if (!cand.socket || !currentMb?.socket || cand.socket === currentMb.socket) {
+      return { ...build, cpuId: cand.id }
+    }
+    if (!fallback) {
+      const altBoards = catalog.motherboards
+        .filter((m) => m.socket === cand.socket)
+        .sort((a, b) => (lowestCny(a.prices) ?? Infinity) - (lowestCny(b.prices) ?? Infinity))
+      for (const altBoard of altBoards) {
+        const altRam = catalog.rams
+          .filter((r) => r.ddrGen === altBoard.ddrGen)
+          .sort((a, b) => (lowestCny(a.prices) ?? Infinity) - (lowestCny(b.prices) ?? Infinity))[0]
+        if (altRam) {
+          fallback = { ...build, cpuId: cand.id, motherboardId: altBoard.id, ramId: altRam.id }
+          break
+        }
+      }
+    }
   }
+  if (fallback) return fallback
   const cheaperCooler = catalog.coolers
     .filter((k) => k.id !== build.coolerId && (lowestCny(k.prices) ?? 0) < (lowestCny(catalog.coolers.find((x) => x.id === build.coolerId)?.prices ?? []) ?? 0))
     .filter((k) => {
